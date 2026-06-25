@@ -47,3 +47,31 @@ nav a.active{
   font-weight: bold;
   border-bottom: 2px solid red;
 }
+
+.hero{
+  height: 90vh;
+  background: url("../img/banner.png") no-repeat center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.hero button{
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: red;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.hero h1{
+  font-size: 56px;
+}
+
+.hero p{
+  font-size: 20px;
+}
