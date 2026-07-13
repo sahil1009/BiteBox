@@ -4,8 +4,146 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+        <link rel="stylesheet" href="css/style.css" />
+
+         <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
 </head>
 <body>
-    <h1>This is Cart</h1>
-</body>
+<!--this is header section-->
+    <header>
+      <nav>
+        <img
+          class="main-logo"
+          src="img/image-removebg-preview.png"
+          alt="logo"
+        />
+
+        <ul>
+          <li><a class="active" href="Home.html">Home</a></li>
+          <li><a href="Menu.html">Menu</a></li>
+          <li><a href="biteDeals.html">BiteDeals</a></li>
+          <li>
+            <a href="Cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+          </li>
+          <li>
+            <a href="Login.html"><i class="fa-solid fa-right-to-bracket"></i>Login</a>
+          </li>
+        </ul> 
+      </nav>
+    </header>
+  
+
+
+    <section class="cart">
+      <h2>Your cart</h2>
+
+      <table>
+        <thead>
+          <th>Item</th>
+          <th>Price</th>
+          <th>Qty</th>
+          <th>Total</th>
+          <th>Remove</th>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td class="item">
+              <img src="/img/menu/1.jpg" alt="">
+              <div>
+                <h4>Cheese Burger</h4>
+                <p>Juicy grilled burger</p>
+              </div>
+            </td>
+
+            <td>₹199</td>
+
+            <td>
+              <div class="qty-box">
+                <button>-</button>
+                <span>1</span>
+                <button>+</button>
+              </div>
+            </td>
+
+            <td>₹199</td>
+
+            <td><button class="remove">❌</button></td>
+
+          </tr>
+
+          <tr>
+            <td class="item">
+              <img src="/img/menu/5.jpg" alt="">
+              <div>
+                <h4>Cheese Pizza</h4>
+                <p>Fresh Pan Cheesy Pizza</p>
+              </div>
+            </td>
+
+            <td>₹199</td>
+
+            <td>
+              <div class="qty-box">
+                <button>-</button>
+                <span>1</span>
+                <button>+</button>
+              </div>
+            </td>
+
+            <td>₹199</td>
+
+            <td><button class="remove">❌</button></td>
+
+
+
+          </tr>
+
+          <tr>
+            <td class="item">
+              <img src="/img/menu/8.jpg" alt="">
+              <div>
+                <h4>Fries</h4>
+                <p>Long Salted Crispy Fries</p>
+              </div>
+            </td>
+
+            <td>₹199</td>
+
+            <td>
+              <div class="qty-box">
+                <button>-</button>
+                <span>1</span>
+                <button>+</button>
+              </div>
+            </td>
+
+            <td>₹199</td>
+
+            <td><button class="remove">❌</button></td>
+          </tr>
+
+
+
+          <tr class="grand-total">
+            <td colspan="3">Grand Total</td>
+            <td>₹797</td>
+            <td><button>Proceed</button></td>
+          </tr>
+
+
+        </tbody>
+
+
+      </table>
+    </section>
+  
+  </body>
 </html>

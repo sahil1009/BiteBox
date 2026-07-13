@@ -1,11 +1,57 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Login</title>
+    <!--font awesome link-->
+    <script src="https://kit.fontawesome.com/YOUR_KIT_CODE.js" crossorigin="anonymous"></script>
+    <script src="https://kit.fontawesome.com/4f8954d007.js" crossorigin="anonymous"></script>
+    <link rel="icon" type="image/x-icon" href="/image/favicon/favicon.ico">
+    <link rel="stylesheet" href="css/style.css">
+
 </head>
+
 <body>
-    <h1>This is Login page</h1>
+    <!--this is header sectio-->
+    <header>
+        <nav>
+
+            <!--logo-->
+             <img
+          class="main-logo"
+          src="img/image-removebg-preview.png"
+          alt="logo"
+        />
+
+            <!--menu-->
+            <ul>
+                <li><a href="index.html" class="active"></i>Home</a></li>
+                <li><a href="menu.html"></i>Menu</a></li>
+                <li><a href="bitedeals.html"></i>Bite Deals</a></li>
+                <li><a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a></li>
+                <li><a href="login.html"><i class="fa-solid fa-right-to-bracket"></i>Login</a></li>
+            </ul>
+
+
+        </nav>
+    </header>
+    <!--end of header section-->
+
+    <!--start authentication sector-->
+    <sectio class="auth-container">
+        <div class="auth-box">
+            <h2>Login to Bite<span>Box</span></h2>
+            <form>
+                <input type="email" placeholder="Enter Email" required>
+                <input type="Passward" placeholder="Enter Passward" required>
+
+                <button type="submit">Login</button>
+            </form>
+            <p><a href="signup.html">Forgot Password</a></p>
+            <p>Don't have an account<a href="signup.html">Signup</a></p>
+        </div>
+    </sectio>
 </body>
 </html>
